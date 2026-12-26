@@ -5,13 +5,13 @@ import { useLocale } from "@/components/LocaleProvider";
 
 const UI = {
   en: {
-    title: (n: number) => `Full catalog — ${n} dark patterns`,
+    title: (n: number) => `Full catalog: ${n} dark patterns`,
     subtitle:
       "Every bad-but-common practice used on this site, grouped by the psychological mechanism it exploits. Visit any page and click the ? bubble to see which of these are live on it.",
     why: "Why it works: ",
   },
   pt: {
-    title: (n: number) => `Catálogo completo — ${n} más práticas`,
+    title: (n: number) => `Catálogo completo: ${n} más práticas`,
     subtitle:
       "Toda prática ruim (mas comum) usada neste site, agrupada pelo mecanismo psicológico que ela explora. Visite qualquer página e clique na bolha ? pra ver quais delas estão ativas ali.",
     why: "Por que funciona: ",

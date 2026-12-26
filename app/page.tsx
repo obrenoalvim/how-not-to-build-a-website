@@ -13,7 +13,7 @@ const UI = {
     ctas: ["Start free trial", "See pricing", "Book a demo", "Watch video", "Join beta", "Compare plans"],
     featured: "Featured",
     ad: "Ad",
-    adTitle: "CloudBurst Hosting — 90% off your first invoice*",
+    adTitle: "CloudBurst Hosting: 90% off your first invoice*",
     adSub: "Styled to blend right in with the article above it.",
     steps: [
       { name: "Plan", desc: "plan" },
@@ -29,7 +29,7 @@ const UI = {
     ctas: ["Iniciar teste grátis", "Ver preços", "Agendar demo", "Assistir vídeo", "Entrar no beta", "Comparar planos"],
     featured: "Destaque",
     ad: "Anúncio",
-    adTitle: "CloudBurst Hosting — 90% off na primeira fatura*",
+    adTitle: "CloudBurst Hosting: 90% off na primeira fatura*",
     adSub: "Estilizado pra se misturar com o conteúdo acima.",
     steps: [
       { name: "Planejar", desc: "planejar" },

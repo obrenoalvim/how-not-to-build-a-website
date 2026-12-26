@@ -4,8 +4,8 @@ import { useEffect, useState } from "react";
 import { useLocale } from "@/components/LocaleProvider";
 
 const UI = {
-  en: (mm: string, ss: string) => `⏳ Launch discount ends in ${mm}:${ss} — offer never actually expires`,
-  pt: (mm: string, ss: string) => `⏳ Desconto de lançamento acaba em ${mm}:${ss} — a oferta nunca expira de verdade`,
+  en: (mm: string, ss: string) => `⏳ Launch discount ends in ${mm}:${ss}, offer never actually expires`,
+  pt: (mm: string, ss: string) => `⏳ Desconto de lançamento acaba em ${mm}:${ss}, a oferta nunca expira de verdade`,
 };
 
 export default function CountdownBanner() {
@@ -14,7 +14,7 @@ export default function CountdownBanner() {
 
   useEffect(() => {
     const id = setInterval(() => {
-      // ponytail: resets instead of expiring — the point of this demo is that it's fake
+      // ponytail: resets instead of expiring, the point of this demo is that it's fake
       setSeconds((s) => (s <= 0 ? 299 : s - 1));
     }, 1000);
     return () => clearInterval(id);

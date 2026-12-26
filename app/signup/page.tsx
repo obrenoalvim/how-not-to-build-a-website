@@ -21,13 +21,13 @@ const UI = {
     marketing: "Send me product offers, partner deals and newsletters",
     submit: "Create account",
     passwordNote:
-      "* Password must contain uppercase, lowercase, a number, a symbol and be 12+ characters — you'll find that out only if you get it wrong.",
+      "* Password must contain uppercase, lowercase, a number, a symbol and be 12+ characters. You'll find that out only if you get it wrong.",
     sidebar: {
       upgrade: "🎉 92% of new users upgrade in week one!",
       quote1: "“Flowly changed how our team works forever.”",
-      author1: "— Someone, Some Company",
+      author1: "Someone, Some Company",
       quote2: "“I can’t imagine going back to spreadsheets.”",
-      author2: "— Someone Else, Another Company",
+      author2: "Someone Else, Another Company",
       limited: "⏰ Limited time: 2 months free on annual plans",
     },
   },
@@ -49,13 +49,13 @@ const UI = {
     marketing: "Quero receber ofertas do produto, promoções de parceiros e newsletters",
     submit: "Criar conta",
     passwordNote:
-      "* A senha precisa ter maiúscula, minúscula, número, símbolo e 12+ caracteres — você só vai descobrir isso se errar.",
+      "* A senha precisa ter maiúscula, minúscula, número, símbolo e 12+ caracteres. Você só vai descobrir isso se errar.",
     sidebar: {
       upgrade: "🎉 92% dos novos usuários fazem upgrade na primeira semana!",
       quote1: "“O Flowly mudou pra sempre como nosso time trabalha.”",
-      author1: "— Alguém, Alguma Empresa",
+      author1: "Alguém, Alguma Empresa",
       quote2: "“Não consigo mais imaginar voltar pra planilhas.”",
-      author2: "— Outra Pessoa, Outra Empresa",
+      author2: "Outra Pessoa, Outra Empresa",
       limited: "⏰ Tempo limitado: 2 meses grátis nos planos anuais",
     },
   },

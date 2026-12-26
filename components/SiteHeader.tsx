@@ -10,6 +10,7 @@ const NAV = {
     { href: "/signup", label: "Sign up" },
     { href: "/login", label: "Log in" },
     { href: "/dashboard", label: "Dashboard" },
+    { href: "/account", label: "Account" },
     { href: "/patterns", label: "All patterns" },
   ],
   pt: [
@@ -18,6 +19,7 @@ const NAV = {
     { href: "/signup", label: "Cadastro" },
     { href: "/login", label: "Login" },
     { href: "/dashboard", label: "Painel" },
+    { href: "/account", label: "Conta" },
     { href: "/patterns", label: "Todas as práticas" },
   ],
 };
@@ -41,12 +43,14 @@ export default function SiteHeader() {
           <div className="flex overflow-hidden rounded-full border border-neutral-300 text-xs font-semibold dark:border-neutral-700">
             <button
               onClick={() => setLocale("en")}
+              aria-pressed={locale === "en"}
               className={`px-2.5 py-1 ${locale === "en" ? "bg-neutral-900 text-white dark:bg-white dark:text-neutral-900" : "text-neutral-500"}`}
             >
               EN
             </button>
             <button
               onClick={() => setLocale("pt")}
+              aria-pressed={locale === "pt"}
               className={`px-2.5 py-1 ${locale === "pt" ? "bg-neutral-900 text-white dark:bg-white dark:text-neutral-900" : "text-neutral-500"}`}
             >
               PT

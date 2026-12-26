@@ -14,9 +14,10 @@ const UI = {
     feeNote: "shown here for the first time",
     keepAddon: "Keep trip protection add-on ($4.99/mo)",
     decline: "No, I don't want to protect my trip",
-    accountRequired: "Account required to continue — no guest checkout.",
+    accountRequired: "Account required to continue, no guest checkout.",
     passwordPlaceholder: "Create a password to finish",
     pay: "Pay $69.48/mo",
+    prices: ["$59.00", "$4.99", "$3.50", "$1.99"],
   },
   pt: {
     title: "Finalização",
@@ -29,9 +30,10 @@ const UI = {
     feeNote: "mostrada aqui pela primeira vez",
     keepAddon: "Manter proteção de viagem (R$4,99/mês)",
     decline: "Não, não quero proteger minha viagem",
-    accountRequired: "Conta obrigatória pra continuar — sem finalização como convidado.",
+    accountRequired: "Conta obrigatória pra continuar, sem finalização como convidado.",
     passwordPlaceholder: "Crie uma senha pra terminar",
     pay: "Pagar R$69,48/mês",
+    prices: ["R$59,00", "R$4,99", "R$3,50", "R$1,99"],
   },
 };
 
@@ -45,10 +47,10 @@ export default function CheckoutPage() {
       <p className="mt-1 text-sm text-rose-600">{t.urgency}</p>
 
       <div className="mt-6 rounded-2xl border border-neutral-200 p-6 dark:border-neutral-800">
-        <Row label={t.plan} value="$59.00" />
-        <Row label={t.addon} value="$4.99" note={t.addonNote} />
-        <Row label={t.serviceFee} value="$3.50" note={t.feeNote} />
-        <Row label={t.convenienceFee} value="$1.99" note={t.feeNote} />
+        <Row label={t.plan} value={t.prices[0]} />
+        <Row label={t.addon} value={t.prices[1]} note={t.addonNote} />
+        <Row label={t.serviceFee} value={t.prices[2]} note={t.feeNote} />
+        <Row label={t.convenienceFee} value={t.prices[3]} note={t.feeNote} />
 
         <label className="mt-4 flex items-start gap-2 text-xs text-neutral-500">
           <input type="checkbox" defaultChecked className="mt-0.5" />
@@ -59,7 +61,7 @@ export default function CheckoutPage() {
         <div className="mt-6 border-t border-neutral-200 pt-4 dark:border-neutral-800">
           <p className="text-sm text-neutral-500">{t.accountRequired}</p>
           <input
-            type="email"
+            type="password"
             placeholder={t.passwordPlaceholder}
             className="mt-3 w-full rounded-lg border border-neutral-300 px-3 py-2 text-sm dark:border-neutral-700 dark:bg-neutral-800"
           />

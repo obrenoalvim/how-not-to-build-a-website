@@ -6,13 +6,13 @@ import { useLocale } from "@/components/LocaleProvider";
 const MESSAGES = {
   en: [
     "Still there? Ask me anything! 👋",
-    "Psst — 20% off if you chat now!",
+    "Psst, 20% off if you chat now!",
     "Need help? I'm right here!",
     "Don't miss out, chat with us!",
   ],
   pt: [
     "Ainda aí? Pergunta o que quiser! 👋",
-    "Psiu — 20% off se você conversar agora!",
+    "Psiu, 20% off se você conversar agora!",
     "Precisa de ajuda? Tô bem aqui!",
     "Não perca essa, fala com a gente!",
   ],
