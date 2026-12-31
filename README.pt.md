@@ -16,6 +16,8 @@ Cada página tem um botão **?** que explica quais padrões estão ativos e por 
 
 [Páginas](#páginas) · [Stack](#stack) · [Rodando](#rodando) · [Por quê](#por-quê) · [Perguntas frequentes](#perguntas-frequentes)
 
+<img src=".github/social-preview.png" alt="how-not-to-build-a-website: 30 dark patterns in one fake SaaS." width="860">
+
 </div>
 
 ---

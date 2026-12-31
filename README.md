@@ -16,6 +16,8 @@ Every page has a **?** button that explains which patterns are live and why they
 
 [Pages](#pages) · [Stack](#stack) · [Running it](#running-it) · [Why](#why) · [FAQ](#faq)
 
+<img src=".github/social-preview.png" alt="how-not-to-build-a-website: 30 dark patterns in one fake SaaS." width="860">
+
 </div>
 
 ---
