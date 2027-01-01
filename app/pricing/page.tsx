@@ -8,6 +8,8 @@ const UI = {
     title: "Simple, transparent pricing",
     sub: "Plus applicable taxes and a platform fee, shown at checkout.",
     choose: "Choose",
+    currency: "$",
+    month: "/mo",
     plans: [
       { name: "Starter", price: 9, original: null, badge: null, features: ["1 project", "Basic reports", "Email support"] },
       { name: "Team", price: 49, original: 79, badge: null, features: ["5 projects", "Basic reports", "Email support"] },
@@ -24,6 +26,8 @@ const UI = {
     title: "Preços simples e transparentes",
     sub: "Mais impostos aplicáveis e taxa de plataforma, mostrados na finalização.",
     choose: "Escolher",
+    currency: "R$",
+    month: "/mês",
     plans: [
       { name: "Inicial", price: 9, original: null, badge: null, features: ["1 projeto", "Relatórios básicos", "Suporte por email"] },
       { name: "Time", price: 49, original: 79, badge: null, features: ["5 projetos", "Relatórios básicos", "Suporte por email"] },
@@ -65,10 +69,10 @@ export default function PricingPage() {
             <h2 className="font-bold">{plan.name}</h2>
             <div className="mt-3 flex items-baseline gap-2">
               {plan.original && (
-                <span className="text-sm text-neutral-400 line-through">${plan.original}</span>
+                <span className="text-sm text-neutral-400 line-through">{t.currency}{plan.original}</span>
               )}
-              <span className="text-3xl font-extrabold">${plan.price}</span>
-              <span className="text-sm text-neutral-400">/mo</span>
+              <span className="text-3xl font-extrabold">{t.currency}{plan.price}</span>
+              <span className="text-sm text-neutral-400">{t.month}</span>
             </div>
             <ul className="mt-5 space-y-2 text-sm text-neutral-600 dark:text-neutral-400">
               {plan.features.map((f) => (

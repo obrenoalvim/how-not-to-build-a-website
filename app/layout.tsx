@@ -21,7 +21,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "How Not To Build A Website",
   description:
-    "A working fake SaaS riddled with common-but-bad UX practices and dark patterns — click the ? on any page to see what's wrong with it.",
+    "A working fake SaaS riddled with common-but-bad UX practices and dark patterns. Click the ? on any page to see what's wrong with it.",
 };
 
 export default function RootLayout({

@@ -12,7 +12,7 @@ const UI = {
       notifications: "Notifications",
       team: "Team members",
       advanced: "Advanced",
-      advancedSub: "Subscription lives 5 menus deep in here",
+      advancedSub: "Subscription lives 5 screens deep in here",
     },
     confirm: {
       title: "Are you sure you want to leave all your progress behind?",
@@ -20,8 +20,8 @@ const UI = {
       continue: "Continue to cancel",
       keep: "Never mind, keep my account",
     },
-    offer1: { text: "Before you go — take 50% off for 3 months?" },
-    offer2: { text: "Last chance — how about a free month instead?" },
+    offer1: { text: "Before you go, take 50% off for 3 months?" },
+    offer2: { text: "Last chance: how about a free month instead?" },
     offerAccept: "Yes, apply discount",
     offerDecline: "No, I'd rather cancel",
     phone: {
@@ -38,7 +38,7 @@ const UI = {
       notifications: "Notificações",
       team: "Membros do time",
       advanced: "Avançado",
-      advancedSub: "A assinatura fica escondida 5 menus abaixo daqui",
+      advancedSub: "A assinatura fica escondida 5 telas abaixo daqui",
     },
     confirm: {
       title: "Tem certeza que quer deixar todo seu progresso pra trás?",
@@ -46,8 +46,8 @@ const UI = {
       continue: "Continuar cancelamento",
       keep: "Deixa pra lá, quero manter minha conta",
     },
-    offer1: { text: "Antes de ir — que tal 50% off por 3 meses?" },
-    offer2: { text: "Última chance — que tal um mês grátis?" },
+    offer1: { text: "Antes de ir, que tal 50% off por 3 meses?" },
+    offer2: { text: "Última chance: que tal um mês grátis?" },
     offerAccept: "Sim, aplicar desconto",
     offerDecline: "Prefiro cancelar mesmo assim",
     phone: {

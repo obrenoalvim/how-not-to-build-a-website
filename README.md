@@ -38,7 +38,7 @@ catalog of 30, grouped by mechanism.
 | `/pricing` | decoy pricing tier, fake price anchor, drip pricing, fake "most popular" badge |
 | `/checkout` | sneaked-in add-on, forced account creation, last-step fees, stacked urgency, confirmshaming |
 | `/dashboard` | fake progress bar, evasive upgrade banner, fake notification badge |
-| `/account` | cancellation buried in menus, guilt-trip retention screen, forced phone call, infinite discount-offer loop |
+| `/account` | cancellation buried in menus, guilt-trip retention screen, forced phone call, stacked discount offers |
 | `/patterns` | the full catalog, browsable independent of the demo pages |
 
 Global (every page): asymmetric cookie consent banner, unsolicited chat nag.

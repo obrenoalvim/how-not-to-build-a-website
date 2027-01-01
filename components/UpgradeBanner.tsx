@@ -4,8 +4,8 @@ import { useState } from "react";
 import { useLocale } from "@/components/LocaleProvider";
 
 const UI = {
-  en: { text: "Unlock advanced reports — upgrade to Business today.", cta: "Upgrade now" },
-  pt: { text: "Desbloqueie relatórios avançados — faça upgrade pro Empresarial hoje.", cta: "Fazer upgrade" },
+  en: { text: "Unlock advanced reports: upgrade to Business today.", cta: "Upgrade now" },
+  pt: { text: "Desbloqueie relatórios avançados: faça upgrade pro Empresarial hoje.", cta: "Fazer upgrade" },
 };
 
 export default function UpgradeBanner() {

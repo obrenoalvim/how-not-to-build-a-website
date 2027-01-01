@@ -38,7 +38,7 @@ de 30 padrões, agrupados por mecanismo.
 | `/pricing` | plano isca (decoy), preço-âncora falso, drip pricing, selo "mais popular" falso |
 | `/checkout` | add-on inserido sem aviso, criação de conta forçada, taxas de última hora, urgência empilhada, confirmshaming |
 | `/dashboard` | barra de progresso falsa, banner de upgrade evasivo, badge de notificação falso |
-| `/account` | cancelamento escondido em menus, tela de retenção por culpa, ligação telefônica forçada, loop infinito de oferta de desconto |
+| `/account` | cancelamento escondido em menus, tela de retenção por culpa, ligação telefônica forçada, ofertas de desconto em sequência |
 | `/patterns` | o catálogo completo, navegável independente das páginas de demo |
 
 Global (em toda página): banner de consentimento de cookies assimétrico, insistência de chat não solicitado.

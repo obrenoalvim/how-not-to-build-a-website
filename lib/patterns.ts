@@ -64,8 +64,8 @@ export const PATTERNS: Pattern[] = [
     name: { en: "Fake countdown timer", pt: "Cronômetro falso" },
     category: { en: "False urgency", pt: "Urgência falsa" },
     description: {
-      en: "A \"deal ends in 04:59\" timer that resets to 5:00 on every page refresh.",
-      pt: "Um cronômetro \"a oferta acaba em 04:59\" que reseta pra 5:00 a cada atualização da página.",
+      en: "A \"deal ends in 04:59\" timer that starts over on every page refresh.",
+      pt: "Um cronômetro \"a oferta acaba em 04:59\" que recomeça a cada atualização da página.",
     },
     why: {
       en: "Manufactured time pressure triggers loss-aversion and rushes decisions before you can think them through.",
@@ -78,8 +78,8 @@ export const PATTERNS: Pattern[] = [
     name: { en: "Fabricated activity counter", pt: "Contador de atividade fabricado" },
     category: { en: "False social proof", pt: "Prova social falsa" },
     description: {
-      en: "\"14 people signed up in the last hour\" — a number that never changes and isn't tied to real data.",
-      pt: "\"14 pessoas se cadastraram na última hora\" — um número que nunca muda e não vem de dado real nenhum.",
+      en: "\"14 people signed up in the last hour\", a number that never changes and isn't tied to real data.",
+      pt: "\"14 pessoas se cadastraram na última hora\", um número que nunca muda e não vem de dado real nenhum.",
     },
     why: {
       en: "Social proof is one of the strongest persuasion levers; faking it borrows trust the product hasn't earned.",
@@ -92,8 +92,8 @@ export const PATTERNS: Pattern[] = [
     name: { en: "Disguised advertisement", pt: "Anúncio disfarçado" },
     category: { en: "Misdirection", pt: "Direcionamento enganoso" },
     description: {
-      en: "A sponsored block styled identically to editorial content, with \"Ad\" in 8px grey text.",
-      pt: "Um bloco patrocinado com o mesmo estilo do conteúdo editorial, com \"Anúncio\" escrito em cinza minúsculo.",
+      en: "A sponsored block styled identically to editorial content, with \"Ad\" in tiny faded text.",
+      pt: "Um bloco patrocinado com o mesmo estilo do conteúdo editorial, com \"Anúncio\" escrito em letra minúscula e apagada.",
     },
     why: {
       en: "Readers apply less scrutiny to what looks like organic content, so the ad borrows credibility it didn't earn.",
@@ -120,12 +120,12 @@ export const PATTERNS: Pattern[] = [
     name: { en: "Competing calls to action", pt: "Chamadas para ação competindo entre si" },
     category: { en: "Choice overload", pt: "Sobrecarga de escolha" },
     description: {
-      en: "Six buttons of the same size and color surround the one action that actually matters.",
-      pt: "Seis botões do mesmo tamanho e cor cercam a única ação que realmente importa.",
+      en: "Six bright buttons of the same size compete at once, and nothing says which one matters.",
+      pt: "Seis botões chamativos do mesmo tamanho competem entre si, e nada diz qual deles importa.",
     },
     why: {
-      en: "Without visual hierarchy, decision fatigue sets in and users default to the easiest thing to notice — often not what they intended.",
-      pt: "Sem hierarquia visual, a fadiga de decisão entra em ação e o usuário clica no que nota primeiro — geralmente não era o que pretendia.",
+      en: "Without visual hierarchy, decision fatigue sets in and users default to the easiest thing to notice, often not what they intended.",
+      pt: "Sem hierarquia visual, a fadiga de decisão entra em ação e o usuário clica no que nota primeiro, geralmente não era o que pretendia.",
     },
     pages: ["home"],
   },
@@ -134,12 +134,12 @@ export const PATTERNS: Pattern[] = [
     name: { en: "Overloaded sign-up form", pt: "Formulário de cadastro sobrecarregado" },
     category: { en: "Cognitive overload", pt: "Sobrecarga cognitiva" },
     description: {
-      en: "The sign-up form asks for 12 fields up front while a sidebar of testimonials, badges and a promo banner compete for the same screen.",
-      pt: "O formulário pede 12 campos de uma vez, enquanto uma barra lateral de depoimentos, selos e banner promocional disputa a mesma tela.",
+      en: "The sign-up form asks for 10 fields up front while a sidebar of testimonials, badges and a promo banner compete for the same screen.",
+      pt: "O formulário pede 10 campos de uma vez, enquanto uma barra lateral de depoimentos, selos e banner promocional disputa a mesma tela.",
     },
     why: {
-      en: "Every extra field and distraction is a chance to lose focus on the one task (finishing the form) — classic decision fatigue engineered right into the layout.",
-      pt: "Cada campo extra e cada distração é uma chance de perder o foco na única tarefa (terminar o formulário) — fadiga de decisão construída direto no layout.",
+      en: "Every extra field and distraction is a chance to lose focus on the one task (finishing the form), classic decision fatigue engineered right into the layout.",
+      pt: "Cada campo extra e cada distração é uma chance de perder o foco na única tarefa (terminar o formulário), fadiga de decisão construída direto no layout.",
     },
     pages: ["signup"],
   },
@@ -152,8 +152,8 @@ export const PATTERNS: Pattern[] = [
       pt: "\"Quero receber ofertas e emails de parceiros\" já vem marcado por padrão, fácil de não perceber.",
     },
     why: {
-      en: "Most people keep the default option even when it doesn't match their preference — the status-quo bias does the persuading for you.",
-      pt: "A maioria mantém a opção padrão mesmo quando não é o que prefere — o viés do status quo faz a persuasão por você.",
+      en: "Most people keep the default option even when it doesn't match their preference: the status-quo bias does the persuading for you.",
+      pt: "A maioria mantém a opção padrão mesmo quando não é o que prefere: o viés do status quo faz a persuasão por você.",
     },
     pages: ["signup"],
   },
@@ -162,7 +162,7 @@ export const PATTERNS: Pattern[] = [
     name: { en: "Buried validation rules", pt: "Regras de validação escondidas" },
     category: { en: "Poor error prevention", pt: "Prevenção de erro deficiente" },
     description: {
-      en: "Required-field asterisks sit in 10px grey text; the actual error only shows up after you hit submit.",
+      en: "Required-field asterisks sit in tiny grey text; the actual error only shows up after you hit submit.",
       pt: "Os asteriscos de campo obrigatório ficam em cinza minúsculo; o erro só aparece depois que você envia o formulário.",
     },
     why: {
@@ -204,12 +204,12 @@ export const PATTERNS: Pattern[] = [
     name: { en: "Vague login errors", pt: "Erros de login vagos" },
     category: { en: "Roach motel", pt: "Roach motel" },
     description: {
-      en: "Wrong password and \"no such account\" show the identical vague message, and password reset is buried four clicks deep.",
-      pt: "Senha errada e \"conta inexistente\" mostram a mesma mensagem vaga, e recuperar senha fica enterrado a quatro cliques de distância.",
+      en: "Wrong password and \"no such account\" show the identical vague message, and password reset is a tiny grey link.",
+      pt: "Senha errada e \"conta inexistente\" mostram a mesma mensagem vaga, e recuperar senha é um linkzinho cinza.",
     },
     why: {
-      en: "Ambiguous errors and hidden recovery paths turn a routine login into a maze — easy to get lost in, hard to get out of.",
-      pt: "Erros ambíguos e caminhos de recuperação escondidos transformam um login rotineiro num labirinto — fácil de se perder, difícil de sair.",
+      en: "Ambiguous errors and hidden recovery paths turn a routine login into a maze, easy to get lost in, hard to get out of.",
+      pt: "Erros ambíguos e caminhos de recuperação escondidos transformam um login rotineiro num labirinto, fácil de se perder, difícil de sair.",
     },
     pages: ["login"],
   },
@@ -218,8 +218,8 @@ export const PATTERNS: Pattern[] = [
     name: { en: "Oversized social login", pt: "Login social superdimensionado" },
     category: { en: "Interface interference", pt: "Interferência de interface" },
     description: {
-      en: "\"Continue with Google\" is a giant colored button; the plain email option is a thin grey link underneath.",
-      pt: "\"Continuar com Google\" é um botão gigante e colorido; o login por email é um linkzinho cinza fino embaixo.",
+      en: "\"Continue with Google\" is a giant colored button; the plain email option is a faint outlined button underneath.",
+      pt: "\"Continuar com Google\" é um botão gigante e colorido; o login por email é um botão apagado, só com contorno, embaixo.",
     },
     why: {
       en: "Steering you toward the option that shares more of your data exploits visual hierarchy, not genuine preference.",
@@ -236,8 +236,8 @@ export const PATTERNS: Pattern[] = [
       pt: "Um plano do meio com preço quase igual ao do plano top, mas com bem menos valor, só pra fazer o plano top parecer uma pechincha.",
     },
     why: {
-      en: "The decoy doesn't need to sell itself — it only exists to shift your reference point so the real target plan looks cheap by comparison.",
-      pt: "A isca não precisa se vender sozinha — ela só existe pra deslocar sua referência e fazer o plano alvo parecer barato por comparação.",
+      en: "The decoy doesn't need to sell itself: it only exists to shift your reference point so the real target plan looks cheap by comparison.",
+      pt: "A isca não precisa se vender sozinha: ela só existe pra deslocar sua referência e fazer o plano alvo parecer barato por comparação.",
     },
     pages: ["pricing"],
   },
@@ -302,8 +302,8 @@ export const PATTERNS: Pattern[] = [
     name: { en: "Forced account creation", pt: "Criação de conta forçada" },
     category: { en: "Forced continuity", pt: "Continuidade forçada" },
     description: {
-      en: "There is no guest checkout — you only discover an account is mandatory after filling in your card details.",
-      pt: "Não existe finalização como convidado — você só descobre que a conta é obrigatória depois de preencher os dados do cartão.",
+      en: "There is no guest checkout: you only discover an account is mandatory on the last screen, next to the pay button.",
+      pt: "Não existe finalização como convidado: você só descobre que a conta é obrigatória na última tela, ao lado do botão de pagar.",
     },
     why: {
       en: "Sinking cost into the flow makes you more likely to push through the extra friction rather than abandon and restart elsewhere.",
@@ -358,8 +358,8 @@ export const PATTERNS: Pattern[] = [
     name: { en: "Profile completion bar that never finishes", pt: "Barra de perfil que nunca termina" },
     category: { en: "Goal-gradient exploitation", pt: "Exploração do gradiente de meta" },
     description: {
-      en: "\"Profile 72% complete\" — finishing one step nudges the percentage but a new \"step\" always appears before 100%.",
-      pt: "\"Perfil 72% completo\" — terminar uma etapa move a porcentagem, mas sempre surge uma \"etapa\" nova antes de chegar em 100%.",
+      en: "\"Profile 72% complete\": finishing one step nudges the percentage but a new \"step\" always appears before 100%.",
+      pt: "\"Perfil 72% completo\": terminar uma etapa move a porcentagem, mas sempre surge uma \"etapa\" nova antes de chegar em 100%.",
     },
     why: {
       en: "We push harder to finish something as it nears completion; keeping the bar permanently almost-done keeps you engaging indefinitely.",
@@ -372,8 +372,8 @@ export const PATTERNS: Pattern[] = [
     name: { en: "Banner that dodges dismissal", pt: "Banner que foge do fechamento" },
     category: { en: "Interface interference", pt: "Interferência de interface" },
     description: {
-      en: "An upgrade banner you close reappears next session, and its close button shifts position to invite a misclick onto the CTA.",
-      pt: "Um banner de upgrade que você fecha reaparece na próxima sessão, e o botão de fechar muda de posição pra provocar um clique errado no botão principal.",
+      en: "The close button never closes the upgrade banner, and it jumps to the other side when you reach for it, inviting a misclick onto the CTA.",
+      pt: "O botão de fechar nunca fecha o banner de upgrade, e pula pro outro lado quando você chega perto, pra provocar um clique errado no botão principal.",
     },
     why: {
       en: "Making the unwanted option persistent and the exit hard to hit relies on wearing down your patience instead of earning a yes.",
@@ -390,22 +390,22 @@ export const PATTERNS: Pattern[] = [
       pt: "Um selo vermelho no ícone do sino sempre mostra um número, mesmo quando não tem nada novo pra ver.",
     },
     why: {
-      en: "Red badges are a learned trigger for \"something needs you\" — faking it hijacks that reflex to drive opens/clicks that aren't actually needed.",
-      pt: "Selos vermelhos são um gatilho aprendido de \"algo precisa de você\" — forjar isso sequestra esse reflexo pra gerar cliques que não eram necessários.",
+      en: "Red badges are a learned trigger for \"something needs you\", and faking it hijacks that reflex to drive opens/clicks that aren't actually needed.",
+      pt: "Selos vermelhos são um gatilho aprendido de \"algo precisa de você\", e forjar isso sequestra esse reflexo pra gerar cliques que não eram necessários.",
     },
     pages: ["dashboard"],
   },
   {
     id: "roach-motel-cancellation",
-    name: { en: "Cancel buried five menus deep", pt: "Cancelamento enterrado cinco menus abaixo" },
+    name: { en: "Cancel buried five screens deep", pt: "Cancelamento enterrado em cinco telas" },
     category: { en: "Roach motel", pt: "Roach motel" },
     description: {
-      en: "Upgrading is one click from the dashboard; cancelling requires five submenus none of which are labeled \"cancel.\"",
-      pt: "Fazer upgrade é um clique a partir do painel; cancelar exige cinco submenus, nenhum deles com o rótulo \"cancelar\".",
+      en: "Upgrading is one click from the dashboard; cancelling takes five screens, and the way in is a menu item not labeled \"cancel.\"",
+      pt: "Fazer upgrade é um clique a partir do painel; cancelar leva cinco telas, e a entrada é um item de menu sem o rótulo \"cancelar\".",
     },
     why: {
-      en: "Asymmetric friction — easy in, hard out — is the textbook roach motel: getting in is effortless, getting out is not.",
-      pt: "Atrito assimétrico — fácil de entrar, difícil de sair — é o roach motel clássico: entrar não custa nada, sair custa muito.",
+      en: "Asymmetric friction (easy in, hard out) is the textbook roach motel: getting in is effortless, getting out is not.",
+      pt: "Atrito assimétrico (fácil de entrar, difícil de sair) é o roach motel clássico: entrar não custa nada, sair custa muito.",
     },
     pages: ["account"],
   },
@@ -439,11 +439,11 @@ export const PATTERNS: Pattern[] = [
   },
   {
     id: "discount-bait-loop",
-    name: { en: "Infinite discount-offer loop", pt: "Loop infinito de ofertas de desconto" },
+    name: { en: "Stacked discount offers", pt: "Ofertas de desconto em sequência" },
     category: { en: "Obstruction", pt: "Obstrução" },
     description: {
-      en: "Clicking \"cancel\" triggers a discount offer; declining it triggers another, then another, before a real cancel option appears.",
-      pt: "Clicar em \"cancelar\" dispara uma oferta de desconto; recusar dispara outra, e mais outra, antes de aparecer uma opção real de cancelar.",
+      en: "Clicking \"cancel\" triggers a discount offer; declining it triggers another, and there is still no real cancel option after that.",
+      pt: "Clicar em \"cancelar\" dispara uma oferta de desconto; recusar dispara outra, e depois dela ainda não aparece uma opção real de cancelar.",
     },
     why: {
       en: "Each extra offer is a fresh chance to change your mind under pressure, turning a two-click task into an endurance test.",
@@ -472,6 +472,8 @@ export function pathToPageKey(pathname: string): PageKey {
       return "dashboard";
     case "account":
       return "account";
+    case "patterns":
+      return "global";
     default:
       return "home";
   }
